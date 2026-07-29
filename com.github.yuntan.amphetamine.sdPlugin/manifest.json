@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "Amphetamine",
+  "Author": "yuntan",
+  "Description": "Amphetamine の無期限セッションを Stream Deck のキー 1 つで入切します。",
+  "Icon": "imgs/plugin-icon",
+  "UUID": "com.github.yuntan.amphetamine",
+  "Version": "0.1.0.0",
+  "SDKVersion": 2,
+  "CodePath": "bin/plugin.js",
+  "Category": "Amphetamine",
+  "CategoryIcon": "imgs/category-icon",
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "6.4"
+  },
+  "Nodejs": {
+    "Version": "20"
+  },
+  "Actions": [
+    {
+      "Name": "セッション",
+      "UUID": "com.github.yuntan.amphetamine.session",
+      "Icon": "imgs/actions/session",
+      "Tooltip": "Amphetamine の無期限セッションを入切します。画面スリープの扱いは Amphetamine の設定に従います。",
+      "Controllers": ["Keypad"],
+      "DisableAutomaticStates": true,
+      "States": [
+        {
+          "Image": "imgs/keys/session-off",
+          "TitleAlignment": "bottom",
+          "FontSize": 9
+        },
+        {
+          "Image": "imgs/keys/session-on",
+          "TitleAlignment": "bottom",
+          "FontSize": 9
+        }
+      ]
+    }
+  ]
+}
