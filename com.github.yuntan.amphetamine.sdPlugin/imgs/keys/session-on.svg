@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <g transform="rotate(-45 36 36)">
-    <rect x="12" y="26" width="48" height="20" rx="10" fill="#ffffff"/>
-    <path d="M36 26v20" fill="none" stroke="#14161b" stroke-width="4"/>
+  <g transform="translate(10.8 1.5) scale(0.7)">
+    <g transform="rotate(-45 36 36)">
+      <rect x="12" y="26" width="48" height="20" rx="10" fill="#ffffff"/>
+      <path d="M36 26v20" fill="none" stroke="#14161b" stroke-width="4"/>
+    </g>
   </g>
 </svg>

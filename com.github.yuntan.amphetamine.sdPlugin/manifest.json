@@ -33,13 +33,15 @@
       "States": [
         {
           "Image": "imgs/keys/session-off",
+          "Title": "スリープ抑止",
           "TitleAlignment": "bottom",
-          "FontSize": 9
+          "FontSize": 11
         },
         {
           "Image": "imgs/keys/session-on",
+          "Title": "スリープ抑止",
           "TitleAlignment": "bottom",
-          "FontSize": 9
+          "FontSize": 11
         }
       ]
     }
